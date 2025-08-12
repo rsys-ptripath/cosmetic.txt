@@ -1,0 +1,50 @@
+! Title: Brave iOS Cosmetic Filters
+! Description: Cosmetic filters for iOS including YouTube and other sites
+! Last modified: 2025-08-12
+! Version: 1.0
+! Homepage: https://brave.com
+
+! NDTV.in Cosmetic Filters
+ndtv.com,ndtv.in##.ad_unit
+ndtv.com,ndtv.in##.ad_unit_320
+ndtv.com,ndtv.in##.ad_unit_250
+ndtv.com,ndtv.in##div[id^="adslot"]
+ndtv.com,ndtv.in##div[id^="taboola"]
+ndtv.com,ndtv.in##.ngad_slot
+ndtv.com,ndtv.in##.ad-slot
+ndtv.com,ndtv.in##.ad-wrap
+ndtv.com,ndtv.in##.global_adunit
+ndtv.com,ndtv.in##.ad-block
+ndtv.com,ndtv.in##.sidebar_ad
+ndtv.com,ndtv.in##div[class*="adBreak"]
+ndtv.com,ndtv.in##.outbrain-slot
+ndtv.com,ndtv.in##.promoted-content
+ndtv.com,ndtv.in##.partner-content
+ndtv.com,ndtv.in##.sponsored-post
+ndtv.com,ndtv.in##div[class*="sticky-ad"]
+ndtv.com,ndtv.in##.video-ad-slot
+ndtv.com,ndtv.in##.dfp-ad
+ndtv.com,ndtv.in##div[id^="div-gpt-ad"]
+ndtv.com,ndtv.in##.social-inside-post
+
+! YouTube Cosmetic Filters
+youtube.com##ytd-promoted-video-renderer
+youtube.com##ytd-promoted-sparkles-web-renderer
+youtube.com##ytd-display-ad-renderer
+youtube.com##ytd-ad-slot-renderer
+youtube.com##.ytp-ad-overlay-container
+youtube.com##.ytp-ad-progress-list
+youtube.com##ytd-merch-shelf-renderer
+youtube.com##.ytp-cards-teaser
+youtube.com##ytd-action-companion-ad-renderer
+youtube.com##ytd-in-feed-ad-layout-renderer
+youtube.com##ytd-banner-promo-renderer
+youtube.com##ytd-video-masthead-ad-v3-renderer
+youtube.com##ytd-engagement-panel-section-list-renderer[target-id='engagement-panel-ads']
+youtube.com##ytd-companion-slot-renderer
+youtube.com##.video-ads.ytp-ad-module
+youtube.com##.ytp-ad-player-overlay
+youtube.com##paper-dialog.ytd-popup-container
+youtube.com##ytd-promoted-sparkles-text-search-renderer
+youtube.com##.ytd-rich-grid-renderer.ytd-rich-section-renderer:has(#rich-shelf-header:has-text(People also watched))
+youtube.com##.ytd-rich-grid-renderer.ytd-rich-section-renderer:has(#rich-shelf-header:has-text(For you))
